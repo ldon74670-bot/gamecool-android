@@ -10,7 +10,8 @@
 - **استعادة تلقائية**: عند إيقاف وضع التبريد تُستعاد إعدادات السطوع والتدوير وعدم الإزعاج الأصلية تلقائياً.
 
 ## التثبيت
-1. حمّل ملف `GameCool.apk` من صفحة **Releases**.
+1. حمّل ملف التطبيق مباشرة: [تحميل GameCool.apk](https://raw.githubusercontent.com/ldon74670-bot/gamecool-android/main/releases/GameCool.apk)
+   (أو من [صفحة الملف على GitHub](https://github.com/ldon74670-bot/gamecool-android/blob/main/releases/GameCool.apk)).
 2. ثبّت التطبيق على هاتفك (أندرويد 8.0 فأحدث).
 3. افتح التطبيق وفعّل الصلاحيات الأربع من داخل قسم الصلاحيات (مرة واحدة فقط).
 

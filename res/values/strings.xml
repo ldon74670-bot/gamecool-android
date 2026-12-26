@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مُبرّد الألعاب</string>
+    <string name="tile_label">وضع التبريد</string>
+    <string name="notif_channel_name">حالة التبريد والزر العائم</string>
+    <string name="notif_channel_desc">يعرض حرارة الهاتف والرام وأزرار التحكم السريع أثناء الألعاب</string>
+    <string name="action_toggle_cool">تبديل التبريد</string>
+    <string name="action_toggle_overlay">الزر العائم</string>
+    <string name="action_stop">إيقاف واستعادة</string>
+</resources>
